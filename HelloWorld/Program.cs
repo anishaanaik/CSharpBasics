@@ -68,5 +68,14 @@
 string s = "hi everyone \"what's\" \nup ghgjgh\\jhhhhh";
 Console.WriteLine(s);
 
+// bool isRainy = false;
+// bool hasUmbrella = true;
+// if(isRainy && hasUmbrella)
+//     Console.WriteLine("It's rainy and I'm not getting wet");
+// if(!isRainy || hasUmbrella)
+//     Console.WriteLine("I'm not getting wet");
+// Console.WriteLine("Ey ok");
+// Console.ReadKey();
+
 
 
